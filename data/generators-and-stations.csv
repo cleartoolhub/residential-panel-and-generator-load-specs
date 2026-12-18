@@ -1,0 +1,41 @@
+id,name,brand,kind,is_inverter,output_mode,running_watts_gas,surge_watts_gas,thd_pct,neutral_bond,tank_gallons,weight_lbs
+predator-9500,Predator 9500 Super Quiet Inverter,Harbor Freight Predator,portable_generator,true,120_240v_split,7600,9500,3,factory_bonded,6.8,258
+predator-8750,Predator 8750 Open-Frame Inverter,Harbor Freight Predator,portable_generator,true,120_240v_split,7000,8750,3,factory_bonded,6.6,146
+predator-5000,Predator 5000 Dual-Fuel Inverter (120V Only),Harbor Freight Predator,portable_generator,true,120v_only,3900,5000,3,floating,3.6,115
+honda-eu7000is,Honda EU7000iS EFI Inverter,Honda,portable_generator,true,120_240v_split,5500,7000,2.5,floating,5.1,263
+honda-em6500sx,Honda EM6500SX iAVR,Honda,portable_generator,false,120_240v_split,5500,7000,5,factory_bonded,6.2,236
+honda-eu2200i,Honda EU2200i Companion (120V Only),Honda,portable_generator,true,120v_only,1800,2200,2.5,floating,0.95,47
+westinghouse-wgen11500tfc,Westinghouse WGen11500TFc Tri-Fuel,Westinghouse,portable_generator,false,120_240v_split,11500,14500,4.5,factory_bonded,9.5,240
+westinghouse-wgen9500df,Westinghouse WGen9500DF Dual-Fuel,Westinghouse,portable_generator,false,120_240v_split,9500,12500,23,factory_bonded,6.6,211
+westinghouse-wgen9500tfc,Westinghouse WGen9500TFc Tri-Fuel,Westinghouse,portable_generator,false,120_240v_split,9500,12500,23,factory_bonded,6.6,218
+westinghouse-igen11000dfc,Westinghouse iGen11000DFc Dual-Fuel Inverter,Westinghouse,portable_generator,true,120_240v_split,9000,11000,3,floating,6.6,198
+champion-201176,Champion 201176 9000W Tri-Fuel Inverter,Champion Power Equipment,portable_generator,true,120_240v_split,7250,9000,3,factory_bonded,6.1,182
+champion-100520,Champion 100520 8750W Open-Frame Inverter,Champion Power Equipment,portable_generator,true,120_240v_split,7000,8750,3,floating,4.2,134
+champion-201074,Champion 201074 8500W Dual-Fuel Inverter,Champion Power Equipment,portable_generator,true,120_240v_split,7000,8500,3,factory_bonded,4.2,146
+champion-100111,Champion 100111 12000W Home Backup,Champion Power Equipment,portable_generator,false,120_240v_split,12000,15000,16,factory_bonded,11,333
+duromax-xp15000eh,DuroMax XP15000EH Dual-Fuel,DuroMax,portable_generator,false,120_240v_split,12000,15000,12,factory_bonded,8.3,360
+duromax-xp13000eh,DuroMax XP13000EH Dual-Fuel,DuroMax,portable_generator,false,120_240v_split,10500,13000,12,factory_bonded,8.3,236
+duromax-xp12000eh,DuroMax XP12000EH Dual-Fuel,DuroMax,portable_generator,false,120_240v_split,9500,12000,12,factory_bonded,8.3,224
+duromax-xp9000ih,DuroMax XP9000iH Dual-Fuel Inverter,DuroMax,portable_generator,true,120_240v_split,7600,9000,3,factory_bonded,6.9,220
+firman-t07571,Firman T07571 Tri-Fuel,Firman,portable_generator,false,120_240v_split,7500,9400,16,factory_bonded,8,212
+firman-t08073,Firman T08073 Tri-Fuel,Firman,portable_generator,false,120_240v_split,8000,10000,11,factory_bonded,8,216
+firman-wh03242,Firman WH03242 Dual-Fuel Inverter (120V Only),Firman,portable_generator,true,120v_only,3200,4000,3,floating,1.8,92
+generac-gp8000e,Generac GP8000E Portable,Generac,portable_generator,false,120_240v_split,8000,10000,18,factory_bonded,7.9,198
+generac-gp6500,Generac GP6500 Portable,Generac,portable_generator,false,120_240v_split,6500,8125,18,factory_bonded,7.9,182
+generac-gp9200e,Generac GP9200E Portable,Generac,portable_generator,false,120_240v_split,9200,11250,18,factory_bonded,7.9,212
+wen-df1100t,WEN DF1100T Dual-Fuel 11000W,WEN,portable_generator,false,120_240v_split,8300,11000,15,factory_bonded,6.6,214
+wen-df475t,WEN DF475T Dual-Fuel 4750W,WEN,portable_generator,false,120_240v_split,3800,4750,15,factory_bonded,4,112
+ecoflow-delta-pro-ultra,EcoFlow DELTA Pro Ultra (Single Inverter),EcoFlow,power_station,true,120_240v_split,7200,10800,2,floating,,185
+ecoflow-delta-pro-3,EcoFlow DELTA Pro 3,EcoFlow,power_station,true,120_240v_split,4000,8000,2,floating,,113
+ecoflow-dual-delta-pro-hub,EcoFlow Dual DELTA Pro + Double Voltage Hub,EcoFlow,power_station,true,120_240v_split,7200,14400,2.5,floating,,198
+ecoflow-delta-pro,EcoFlow DELTA Pro Single (120V Only),EcoFlow,power_station,true,120v_only,3600,7200,2.5,floating,,99
+anker-solix-f3800,Anker SOLIX F3800,Anker SOLIX,power_station,true,120_240v_split,6000,9000,2.5,floating,,132
+anker-solix-f3800-plus,Anker SOLIX F3800 Plus,Anker SOLIX,power_station,true,120_240v_split,6000,9000,2.5,switchable_or_verify,,136
+jackery-explorer-5000-plus,Jackery Explorer 5000 Plus,Jackery,power_station,true,120_240v_split,7200,14400,2,floating,,134
+jackery-dual-2000-plus,Jackery Dual Explorer 2000 Plus (240V Kit),Jackery,power_station,true,120_240v_split,6000,12000,2.5,floating,,123
+bluetti-apex-300,Bluetti Apex 300,Bluetti,power_station,true,120_240v_split,3840,7680,2,floating,,84
+bluetti-dual-ac500-hub,Bluetti Dual AC500 + Split-Phase Hub,Bluetti,power_station,true,120_240v_split,10000,20000,2.5,floating,,290
+bluetti-ep500pro-split-phase,Bluetti Dual EP500Pro Split-Phase,Bluetti,power_station,true,120_240v_split,6000,12000,2.5,floating,,366
+bluetti-dual-ac300,Bluetti Dual AC300 + Split-Phase Hub,Bluetti,power_station,true,120_240v_split,6000,12000,2.5,floating,,254
+goal-zero-yeti-pro-4000,Goal Zero Yeti PRO 4000 (120V Only),Goal Zero,power_station,true,120v_only,3600,7200,2.5,floating,,114
+bluetti-ac300-single,Bluetti AC300 Single Unit (120V Only),Bluetti,power_station,true,120v_only,3000,6000,2.5,floating,,127

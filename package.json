@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/residential-panel-and-generator-load-specs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Residential electrical planning dataset: 39 load centers, 40 generators/power stations, and 44 appliance RLA/LRA profiles (JSON + CSV).",
+  "homepage": "https://panel.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}

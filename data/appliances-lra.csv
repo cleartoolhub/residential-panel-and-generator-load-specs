@@ -1,0 +1,45 @@
+id,name,category,voltage,recommended_breaker_amps,poles,running_watts,rla_amps,lra_amps,soft_start_compatible,nec_category
+central-ac-2-ton,Central AC Condenser — 2.0 Ton (Single-Stage),hvac_cooling,240,20,2,2200,10.5,56,true,hvac_ac
+central-ac-2-5-ton,Central AC Condenser — 2.5 Ton (Single-Stage),hvac_cooling,240,25,2,2700,12.8,68,true,hvac_ac
+central-ac-3-ton,Central AC Condenser — 3.0 Ton (Single-Stage),hvac_cooling,240,30,2,3300,15.4,79,true,hvac_ac
+central-ac-3-5-ton,Central AC Condenser — 3.5 Ton (Single-Stage),hvac_cooling,240,35,2,3850,17.9,96,true,hvac_ac
+central-ac-4-ton,Central AC Condenser — 4.0 Ton (Single-Stage),hvac_cooling,240,40,2,4400,20.5,112,true,hvac_ac
+central-ac-5-ton,Central AC Condenser — 5.0 Ton (Single-Stage),hvac_cooling,240,50,2,5400,25,134,true,hvac_ac
+heat-pump-3-ton-inverter,Cold-Climate Inverter Heat Pump — 3.0 Ton,hvac_heating,240,35,2,3600,16.5,22,false,hvac_heat_pump
+heat-pump-4-ton-single-stage,Heat Pump Condenser — 4.0 Ton (Single-Stage),hvac_heating,240,40,2,4500,21,115,true,hvac_heat_pump
+electric-heat-strip-10kw,Air Handler Aux Electric Heat Strip — 10 kW,hvac_heating,240,60,2,10000,,,false,hvac_electric_heat
+electric-baseboard-heat-5kw,Electric Baseboard Heating Circuit — 5 kW,hvac_heating,240,30,2,5000,,,false,hvac_electric_heat
+gas-furnace-ecm-blower,Gas Furnace & Variable-Speed ECM Blower,hvac_heating,120,15,1,750,6.3,14,false,fastened_appliance
+mini-split-18k-btu,"Ductless Mini-Split Heat Pump — 18,000 BTU",hvac_cooling,240,20,2,1550,7,11,false,hvac_heat_pump
+window-ac-12k-btu,"Window / Portable Inverter AC — 12,000 BTU",hvac_cooling,120,15,1,1100,9.5,28,false,non_coincident_other
+well-pump-0-5-hp-240v,Submersible Well Pump — 1/2 HP (240V),water_well,240,15,2,1200,6,25,true,fastened_appliance
+well-pump-0-75-hp-240v,Submersible Well Pump — 3/4 HP (240V),water_well,240,15,2,1650,8,35,true,fastened_appliance
+well-pump-1-hp-240v,Submersible Well Pump — 1.0 HP (240V),water_well,240,20,2,2100,9.8,42,true,fastened_appliance
+well-pump-1-5-hp-240v,Submersible Well Pump — 1.5 HP (240V),water_well,240,20,2,2800,11.5,52,true,fastened_appliance
+evse-16a-l2,Level 2 EV Charger — 16A (20A Breaker),evse,240,20,2,3840,,,false,evse
+evse-32a-l2,Level 2 EV Charger — 32A (40A Breaker),evse,240,40,2,7680,,,false,evse
+evse-40a-l2,Level 2 EV Charger — 40A (50A Breaker / NEMA 14-50),evse,240,50,2,9600,,,false,evse
+evse-48a-l2,Level 2 EV Charger — 48A Hardwired (60A Breaker),evse,240,60,2,11520,,,false,evse
+evse-80a-l2,Level 2 EV Charger — 80A Hardwired (100A Breaker),evse,240,100,2,19200,,,false,evse
+electric-range-12kw,Electric Range / Induction Stove — 12 kW,kitchen,240,50,2,12000,,,false,range
+double-wall-oven-8kw,Double Electric Wall Oven — 8 kW,kitchen,240,40,2,8000,,,false,range
+electric-dryer-5-5kw,"Electric Clothes Dryer — 5,500W (120/240V)",laundry,240,30,2,5500,,,false,dryer
+water-heater-resistive-4-5kw,"Electric Tank Water Heater — 4,500W",water_heater,240,30,2,4500,,,false,fastened_appliance
+water-heater-heat-pump-240v,Hybrid Heat Pump Water Heater (240V),water_heater,240,30,2,900,4.2,16,false,fastened_appliance
+tankless-water-heater-18kw,Electric Tankless Water Heater — 18 kW,water_heater,240,80,2,18000,,,false,fastened_appliance
+refrigerator-kitchen-120v,Kitchen Refrigerator / Freezer (120V),refrigeration,120,20,1,350,3.2,14,false,small_appliance
+chest-freezer-garage-120v,Garage Chest Freezer (120V),refrigeration,120,15,1,220,2.2,11,false,non_coincident_other
+sump-pump-0-5-hp-120v,Basement Sump Pump — 1/2 HP (120V),sump_drainage,120,15,1,800,7.5,28,false,fastened_appliance
+sewage-ejector-pump-120v,Sewage Ejector Pump — 1/2 HP (120V),sump_drainage,120,20,1,950,9,34,false,fastened_appliance
+microwave-built-in-120v,Built-In Microwave Oven (120V),kitchen,120,20,1,1500,,,false,fastened_appliance
+dishwasher-disposal-120v,Dishwasher & Garbage Disposal (120V),kitchen,120,20,1,1400,,,false,fastened_appliance
+kitchen-small-appliance-120v,Kitchen Countertop Small Appliance Circuit (20A),kitchen,120,20,1,1200,,,false,small_appliance
+washing-machine-120v,Laundry Washing Machine (120V 20A),laundry,120,20,1,900,7.5,18,false,laundry
+led-lighting-general-120v,General LED Lighting & Living Room Outlets (15A),lighting_general,120,15,1,360,,,false,general_lighting
+home-office-internet-ups,"Home Office, Fiber ONT, Wi-Fi Router & UPS (120V)",medical_comms,120,15,1,320,,,false,general_lighting
+medical-cpap-bedroom-120v,Primary Bedroom & Medical CPAP / Concentrator (120V),medical_comms,120,15,1,240,,,false,general_lighting
+space-heater-1500w-120v,"Portable Electric Space Heater — 1,500W (120V)",hvac_heating,120,15,1,1500,,,false,non_coincident_other
+garage-door-opener-120v,Garage Door Opener & Garage Outlets (120V),workshop_other,120,20,1,600,5,16,false,general_lighting
+hot-tub-spa-50a-240v,Outdoor Hot Tub / Spa Pack (50A 240V),workshop_other,240,50,2,9600,,,false,fastened_appliance
+gas-range-120v-igniter,Gas Range / Oven (120V Spark Igniter & Clock),kitchen,120,20,1,350,,,false,small_appliance
+gas-clothes-dryer-120v,Gas Clothes Dryer (120V Drum Motor & Igniter),laundry,120,20,1,750,6.3,18,false,small_appliance

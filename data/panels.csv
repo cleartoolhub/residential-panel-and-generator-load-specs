@@ -1,0 +1,40 @@
+id,brand,series,model_number,spaces,max_circuits,main_breaker_amps,busbar_rating_amps,pole_pitch_in,tandem_rule,interlock_part_numbers
+square-d-qo-20-space-100a,Square D,QO,QO120M100P,20,24,100,100,0.75,bottom_half_only,QOCRBGK1C
+square-d-qo-24-space-100a,Square D,QO,QO124M100P,24,34,100,100,0.75,bottom_half_only,QOCRBGK1C
+square-d-qo-24-space-125a,Square D,QO,QO124M125P,24,34,125,125,0.75,bottom_half_only,QOCRBGK1C
+square-d-qo-30-space-150a,Square D,QO,QO130M150P,30,40,150,150,0.75,bottom_half_only,QOCGK2C
+square-d-qo-30-space-200a,Square D,QO,QO130M200P,30,40,200,200,0.75,bottom_half_only,QOCGK2C
+square-d-qo-40-space-200a,Square D,QO,QO140M200P,40,60,200,200,0.75,bottom_half_only,QOCGK2C
+square-d-qo-42-space-200a,Square D,QO,QO142M200P,42,60,200,200,0.75,bottom_half_only,QOCGK2C
+square-d-qo-42-space-225a,Square D,QO,QO142M225P,42,60,225,225,0.75,all_slots,QOCGK2C
+square-d-homeline-20-space-100a,Square D,Homeline,HOM2040M100PC,20,40,100,100,1,all_slots,HOMCRBGK1C
+square-d-homeline-24-space-100a,Square D,Homeline,HOM2448M100PC,24,48,100,100,1,all_slots,HOMCRBGK1C
+square-d-homeline-24-space-125a,Square D,Homeline,HOM2448M125PC,24,48,125,125,1,all_slots,HOMCRBGK1C
+square-d-homeline-30-space-150a,Square D,Homeline,HOM3060M150PC,30,60,150,150,1,all_slots,HOMCGK2C
+square-d-homeline-30-space-200a,Square D,Homeline,HOM3060M200PC,30,60,200,200,1,all_slots,HOMCGK2C
+square-d-homeline-40-space-200a,Square D,Homeline,HOM4080M200PC,40,80,200,200,1,all_slots,HOMCGK2C
+square-d-homeline-42-space-200a,Square D,Homeline,HOM4284M200PC,42,84,200,200,1,all_slots,HOMCGK2C
+square-d-homeline-42-space-225a,Square D,Homeline,HOM4284M225PC,42,84,200,225,1,all_slots,HOMCGK2C
+eaton-ch-20-space-100a,Eaton,CH (Tan Handle),CH20B100R,20,20,100,100,0.75,none_non_ctl,CHMIKCH
+eaton-ch-24-space-125a,Eaton,CH (Tan Handle),CHP24B125X2,24,32,125,125,0.75,bottom_half_only,CHPMIKCH
+eaton-ch-30-space-150a,Eaton,CH (Tan Handle),CHP30B150X5,30,42,150,150,0.75,bottom_half_only,CHPMIKCSR
+eaton-ch-30-space-200a,Eaton,CH (Tan Handle),CHP30B200X5,30,42,200,200,0.75,bottom_half_only,CHPMIKCSR
+eaton-ch-40-space-200a,Eaton,CH (Tan Handle),CHP40B200X6,40,60,200,200,0.75,bottom_half_only,CHPMIKCSR
+eaton-ch-42-space-225a,Eaton,CH (Tan Handle),CHP42B225X7,42,84,225,225,0.75,all_slots,CHPMIKCSR
+eaton-br-20-space-100a,Eaton,BR,BRP20B100,20,40,100,100,1,all_slots,BRPMIKBR
+eaton-br-24-space-125a,Eaton,BR,BRP24B125,24,48,125,125,1,all_slots,BRPMIKBR
+eaton-br-30-space-150a,Eaton,BR,BRP30B150,30,60,150,150,1,all_slots,BRPMIKCSR
+eaton-br-30-space-200a,Eaton,BR,BRP30B200,30,60,200,200,1,all_slots,BRPMIKCSR
+eaton-br-40-space-200a,Eaton,BR,BRP40B200,40,80,200,200,1,all_slots,BRPMIKCSR
+eaton-br-42-space-200a,Eaton,BR,BRP42B200,42,84,200,200,1,all_slots,BRPMIKCSR
+siemens-es-20-space-100a,Siemens,ES Series,E2020MB1100,20,20,100,100,1,none_non_ctl,ECSBPK04
+siemens-pl-24-space-125a,Siemens,PL Series,P2448B1125CU,24,48,125,125,1,all_slots,ECSBPK01
+siemens-pl-30-space-150a,Siemens,PL Series,P3048B1150CU,30,48,150,150,1,bottom_half_only,ECSBPK03
+siemens-pl-40-space-200a,Siemens,PL Series,P4040B1200CU,40,40,200,200,1,none_non_ctl,ECSBPK03
+siemens-pn-40-space-200a,Siemens,PN Plug-On Neutral,PN4060B1200C,40,60,200,200,1,bottom_half_only,ECSBPK10
+siemens-pl-42-space-200a,Siemens,PL Series,P4260B1200CU,42,60,200,200,1,bottom_half_only,ECSBPK03
+ge-powermark-gold-20-space-100a,GE / ABB,PowerMark Gold,TM2010CCU,20,40,100,100,1,ge_thqp_designated,K-8016 / Check GE Label
+ge-powermark-gold-24-space-100a,GE / ABB,PowerMark Gold,TM2410CCU,24,48,100,100,1,ge_thqp_designated,K-8016 / Check GE Label
+ge-powermark-gold-30-space-150a,GE / ABB,PowerMark Gold,TM3015CCU,30,60,150,150,1,ge_thqp_designated,THQLLX1
+ge-powermark-gold-40-space-200a,GE / ABB,PowerMark Gold,TM4020CCU,40,80,200,200,1,ge_thqp_designated,THQLLX1
+ge-powermark-gold-42-space-200a,GE / ABB,PowerMark Gold,TM4220CCU,42,84,200,200,1,ge_thqp_designated,THQLLX1
