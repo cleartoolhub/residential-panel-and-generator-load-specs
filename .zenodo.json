@@ -1,0 +1,40 @@
+{
+  "title": "Residential Breaker Panel, Standby Generator & Appliance LRA Load Specs",
+  "upload_type": "dataset",
+  "description": "Residential electrical planning dataset: 39 load centers, 40 generators/power stations, and 44 appliance RLA/LRA profiles (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "electrical",
+    "generators",
+    "nec",
+    "home-backup",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://panel.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
